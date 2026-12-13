@@ -6,6 +6,17 @@
    - education  and more, 
 
 
+## Clone the project
+
+Open a terminal and run:
+
+```bash
+git clone https://github.com/simpalk908-debug/YourIntro.git
+cd YourIntro/frontend
+```
+
+This project is in the `frontend/` directory of the repository.
+
 
 ## objective 
     - learning web-dev, this is simple fronted project 
@@ -17,6 +28,37 @@
   -- landing page , consisting of ( header + main area + footer)
   -- dummy login system , where user can login 
   -- after login, a dashboard , showing users current info 
+
+
+## Folder structure
+
+```text
+frontend/
+|-- public/
+|   `-- favicon.svg
+|-- src/
+|   |-- assets/
+|   |-- components/
+|   |   |-- Header.jsx
+|   |   |-- Navbar.jsx
+|   |   `-- Footer.jsx
+|   |-- pages/
+|   |   |-- Landing.jsx
+|   |   |-- Login.jsx
+|   |   `-- Dashboard.jsx
+|   |-- data/
+|   |   `-- dummyData.js
+|   |-- App.jsx
+|   |-- main.jsx
+|   `-- styles.css
+|-- index.html
+|-- package.json
+`-- README.md
+```
+
+`src/components/` contains reusable layout elements. `src/pages/` contains the
+landing, login and dashboard views. `src/data/dummyData.js` stores the sample
+profile data, and `src/styles.css` contains the shared application styles.
 
 
 ## dummy data to add 
@@ -44,6 +86,7 @@
 - `JavaScript`	Logic and functionality
 - `React`	Components, state and UI rendering
 - `Vite`	Development server and JSX processing        
+
 
 
 
